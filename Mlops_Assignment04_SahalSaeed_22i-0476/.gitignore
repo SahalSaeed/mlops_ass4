@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+env/
+
+# DVC
+/.dvc/cache/
+data/__dvc_cache__/
+*.dvc
+.dvcignore
+
+# Models & artifacts
+models/
+*.pkl
+*.joblib
+components/*.yaml
+
+# Kubeflow outputs
+pipeline.yaml
+*.tar.gz
+
+# Docker
+docker-compose.override.yml
+
+# OS
+.DS_Store
